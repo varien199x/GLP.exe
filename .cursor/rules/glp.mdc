@@ -1,0 +1,11 @@
+---
+description: GLP.exe — Deep forensic system debloat, hardware/driver/firmware audit, folder triage, and rollback-safe cleanup for Windows, macOS, and Linux.
+alwaysApply: false
+---
+
+When the user asks to debloat, clean up, optimize, or forensically audit their computer:
+1. Follow `SKILL.md` and `references/safety-rules.md` in this repository.
+2. Load the host OS playbook (`references/windows-forensics.md`, `references/macos-forensics.md`, or `references/linux-forensics.md`).
+3. Start with a read-only weigh-in (`python3 scripts/glp.py scan` / `python scripts/glp.py scan`).
+4. Interview the user with exact sizes and ages before deleting any non-temp folder or application.
+5. Apply approved actions through `scripts/glp.py apply` (generating rollback snapshots) and finish with `scripts/glp.py weigh-in`.
